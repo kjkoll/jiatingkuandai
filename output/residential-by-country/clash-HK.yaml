@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  server: 116.48.34.227
+  port: 443
+  udp: true
+  type: hysteria2
+  password: f609abb4-ed17-11ee-9fa2-f23c9164ca5d
+  sni: 14b32788-tpneo0-txfm0f-1qxa1.hk3.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -12,14 +20,6 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: quick.634570.xyz
-  port: 34567
-  udp: true
-  type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
