@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇿 BZ 01 - xiaohe",
-      "server": "104.21.26.207",
+      "tag": "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe",
+      "server": "188.114.97.1",
       "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
       "tls": {
         "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
+        "server_name": "orc.a56.me",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
+        "path": "/cdnws",
         "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
+          "Host": "orc.a56.me"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇿 BZ 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇿 BZ 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
