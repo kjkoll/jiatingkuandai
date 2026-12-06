@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 187.55.160.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
-  tls: true
-  servername: dune-vale.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 37.235.217.232
   port: 443
   udp: true
@@ -29,7 +16,7 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 37.235.217.114
   port: 443
   udp: true
@@ -40,72 +27,139 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: edge.bookmai.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 176.114.83.147
+  server: 176.108.253.141
   port: 443
   udp: true
   type: vless
   uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  servername: okaqyrrjjtgvihuows.fcloudservices.site
+  servername: ouvlfjgijrshkcinmb.fcloudservices.site
   skip-cert-verify: false
-  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 176.57.215.54
-  port: 37508
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: dsafdsdfg.whitenw.net
-  port: 12349
-  udp: true
-  type: vless
-  uuid: de587e69-c294-4c6f-b529-0f40607b8838
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
-    short-id: c9f29eea
-  servername: ligastavok.ru
-  client-fingerprint: safari
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 201.8.64.254
+  server: 196.242.10.38
   port: 443
   udp: true
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
   client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 31.129.97.113
+  port: 2053
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: d4c62396-4c5c-4c0f-9864-535c9acf6729
+  flow: xtls-rprx-vision
   tls: true
-  servername: xinnusvpn.duckdns.org
+  reality-opts:
+    public-key: J89V4GLvtedLOJSRj0MdCKObmUAtCoDcQXdcPu6kyx0
+    short-id: 64f304019774a534
+  servername: us2.edge-sync.one
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  server: 46.8.220.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  tls: true
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+  servername: tvsportslive.fr
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
   skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,6 +173,14 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -132,5 +194,13 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 10 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 11 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 14 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 15 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 16 - xiaohe
 rules:
 - MATCH,PROXIES
