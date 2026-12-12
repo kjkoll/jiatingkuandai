@@ -4,24 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "222.167.237.177",
-      "server_port": 443,
-      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
-      "tls": {
-        "enabled": true,
-        "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "86851c9f1da3ba07"
-      }
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
     },
     {
       "type": "hysteria2",
@@ -38,30 +26,6 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "130.49.189.27",
-      "server_port": 443,
-      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
-      "tls": {
-        "enabled": true,
-        "server_name": "dji.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
-          "short_id": "09487e55"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
       "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "77732a7c-ee0b-0001-ac74-1859ca2bf9ad",
@@ -87,16 +51,42 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-      "server": "185.178.208.167",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+      "server": "95.129.232.184",
       "server_port": 443,
-      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
+      "uuid": "749f5705-2df3-4c3f-aee4-16dbf9c9d42e",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
+        "server_name": "global.prem-ai.shop",
         "insecure": false,
         "alpn": [
           "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444",
+        "headers": {
+          "Host": "global.prem-ai.shop"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
+      "server": "168.113.140.19",
+      "server_port": 443,
+      "uuid": "c12e8e70-410d-4fb5-9409-b0068b8999f4",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
+        "insecure": false,
+        "alpn": [
+          "h2"
         ],
         "utls": {
           "enabled": true,
@@ -104,11 +94,8 @@
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
