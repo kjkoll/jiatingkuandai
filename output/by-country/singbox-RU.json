@@ -6,16 +6,13 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "222.167.237.236",
+      "server": "222.167.237.177",
       "server_port": 443,
-      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
+      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
       "tls": {
         "enabled": true,
-        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "server_name": "myrtle-sound.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -23,7 +20,7 @@
       },
       "transport": {
         "type": "grpc",
-        "service_name": "3fa1cdac1830d911"
+        "service_name": "86851c9f1da3ba07"
       }
     },
     {
@@ -41,70 +38,33 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "9a7c6ct.msk5.hopnode.icu",
+      "server": "130.49.189.27",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
       "tls": {
         "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-      "server": "217.198.13.11",
-      "server_port": 443,
-      "uuid": "3e58f3a5-aac5-44a9-8187-ef13de47d5e7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lvcdn-origin.sysopnova.art",
+        "server_name": "dji.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6CURJnMAOf61WT7dd8Zgk8aY2KIrnxXk-eDcrHualxc",
-          "short_id": "ddca4ddf0ba3a6ff"
+          "public_key": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
+          "short_id": "09487e55"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false
       },
       "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
-        }
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
       "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "32e4d838-71fa-0001-93d3-5047c0550eb0",
+      "uuid": "77732a7c-ee0b-0001-ac74-1859ca2bf9ad",
       "tls": {
         "enabled": true,
         "server_name": "bioton-trade.ru",
@@ -114,7 +74,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -127,13 +87,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaohe",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
       "server": "185.178.208.167",
       "server_port": 443,
-      "uuid": "dfa197a9-e411-4a3c-aaa0-5ffcd90ac497",
+      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
       "tls": {
         "enabled": true,
-        "server_name": "inetdostup.com",
+        "server_name": "bioton-trade.ru",
         "insecure": false,
         "alpn": [
           "http/1.1"
@@ -145,9 +105,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/api/v2/stream",
+        "path": "/session-ws",
         "headers": {
-          "Host": "s677777.autokupol.ru"
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
@@ -160,9 +120,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ]
     },
     {
@@ -173,9 +131,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
