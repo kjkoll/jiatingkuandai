@@ -10,8 +10,21 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 147.45.221.88
+  port: 443
+  udp: true
+  type: vless
+  uuid: 221227ab-e070-4302-aecb-09ab0346ccb5
+  tls: true
+  servername: nd2.efv.me
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -19,46 +32,73 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 77732a7c-ee0b-0001-ac74-1859ca2bf9ad
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 95.129.232.184
-  port: 443
+  server: 147.45.97.130
+  port: 2066
   udp: true
   type: vless
-  uuid: 749f5705-2df3-4c3f-aee4-16dbf9c9d42e
+  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
+  flow: xtls-rprx-vision
   tls: true
-  servername: global.prem-ai.shop
-  skip-cert-verify: false
+  reality-opts:
+    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
+    short-id: 1b2a3f
+  servername: google.com
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 78.159.240.11
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
   client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: 46.243.234.101
+  port: 445
+  udp: true
+  type: vless
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  tls: true
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: random
   network: ws
   ws-opts:
-    path: /gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444
+    path: /wsnl
     headers:
-      Host: global.prem-ai.shop
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 168.113.140.19
-  port: 443
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  server: 78.159.246.83
+  port: 445
   udp: true
   type: vless
-  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
   tls: true
-  servername: cdn.juk.su
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
@@ -72,6 +112,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,5 +125,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
