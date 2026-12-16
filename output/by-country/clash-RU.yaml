@@ -18,17 +18,26 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 188.130.233.23
-  port: 8506
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: nd2.efv.me
+  port: 443
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
+  uuid: 5b8b7a66-9e15-473b-8c67-ac3fa7191808
   tls: true
-  servername: loravu.karzino-connected.com
+  servername: nd2.efv.me
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: media.60d44c201fc77d48.SessionGateway
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 159.194.229.179
   port: 443
   udp: true
@@ -49,6 +58,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +67,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
