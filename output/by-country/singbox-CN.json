@@ -11,8 +11,7 @@
       "uuid": "c2739007-0b45-4799-8c8f-63265965d926",
       "security": "auto",
       "transport": {
-        "type": "ws",
-        "path": "/"
+        "type": "ws"
       }
     },
     {
@@ -23,8 +22,30 @@
       "uuid": "44e4b174-fc3d-44da-94c5-4ef12ddedd33",
       "security": "auto",
       "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇳 CN 03 - xiaohe",
+      "server": "188.114.98.198",
+      "server_port": 443,
+      "uuid": "d394eddd-cbc3-4576-8f75-b40bde92d08e",
+      "tls": {
+        "enabled": true,
+        "server_name": "guduz-tmvr.fggf2026.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
         "type": "ws",
-        "path": "/"
+        "path": "/stream/DEVCOP/b40bde92d08e/loc-0?ed=2048",
+        "headers": {
+          "Host": "guduz-tmvr.fggf2026.workers.dev"
+        }
       }
     },
     {
@@ -33,7 +54,8 @@
       "outbounds": [
         "auto",
         "🇨🇳 CN 01 - xiaohe",
-        "🇨🇳 CN 02 - xiaohe"
+        "🇨🇳 CN 02 - xiaohe",
+        "🇨🇳 CN 03 - xiaohe"
       ]
     },
     {
@@ -41,7 +63,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇳 CN 01 - xiaohe",
-        "🇨🇳 CN 02 - xiaohe"
+        "🇨🇳 CN 02 - xiaohe",
+        "🇨🇳 CN 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

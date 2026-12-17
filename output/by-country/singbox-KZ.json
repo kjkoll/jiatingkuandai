@@ -12,10 +12,7 @@
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "38.107.234.57"
-        }
+        "path": "/vmess/"
       }
     },
     {
