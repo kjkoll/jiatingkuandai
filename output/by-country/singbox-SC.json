@@ -13,9 +13,12 @@
         "enabled": true,
         "server_name": "45.145.56.78",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -34,7 +37,7 @@
         "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -44,15 +47,27 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-      "server": "156.226.174.41",
-      "server_port": 3232,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "server": "ec5a2bg.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
         "enabled": true,
-        "server_name": "t29.emnode.top",
-        "insecure": false
+        "server_name": "ec5a2bg.es2.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
       }
     },
     {
