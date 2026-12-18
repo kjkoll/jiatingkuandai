@@ -30,7 +30,22 @@ proxies:
     short-id: c9aeca4f
   servername: v1-dy.ixigua.com
   client-fingerprint: safari
-- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
+- name: 🇨🇳 CN 03 (家宽) - xiaohe
+  server: guangzhou.ednovas.life
+  port: 22222
+  udp: true
+  type: vmess
+  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
+  alterId: 0
+  cipher: auto
+- name: 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   server: 66.132.239.9
   port: 1443
   udp: true
@@ -43,21 +58,6 @@ proxies:
     short-id: c0056ef5
   servername: v1-dy.ixigua.com
   client-fingerprint: firefox
-- name: 🇨🇳 CN 04 (家宽) - xiaohe
-  server: guangzhou.ednovas.life
-  port: 22222
-  udp: true
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-  alterId: 0
-  cipher: auto
-- name: 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
@@ -73,9 +73,9 @@ proxy-groups:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇨🇳 CN 04 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
+  - 🇨🇳 CN 03 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
 - name: AUTO
   type: url-test
@@ -84,9 +84,9 @@ proxy-groups:
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
   - 🇬🇧 英国 (United Kingdom) 02 (移动家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇨🇳 CN 04 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe
+  - 🇨🇳 CN 03 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
