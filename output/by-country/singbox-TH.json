@@ -4,8 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
+      "server": "help1.digikala-aparat-zula.com",
+      "server_port": 443,
+      "uuid": "20e565e1-3858-40bf-94e8-4ec9624fc985",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb8.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb8.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
       "server": "158.173.247.130",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,7 +36,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
       "server": "158.173.247.130",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -25,22 +48,34 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
+      "server": "8.213.215.69",
+      "server_port": 53612,
+      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/ggf",
+        "path": "/111"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "transport": {
+        "type": "ws",
+        "path": "/yay",
         "headers": {
-          "Host": "dz1wsoabehhmc.cloudfront.net"
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 06 - xiaohe",
       "server": "13.249.74.88",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -54,7 +89,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 05 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
@@ -68,15 +103,15 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+      "tag": "🇹🇭 泰国 (Thailand) 08 - xiaohe",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
       "transport": {
         "type": "ws",
-        "path": "/yay",
+        "path": "/ggf",
         "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
+          "Host": "dz1wsoabehhmc.cloudfront.net"
         }
       }
     },
@@ -90,7 +125,9 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 08 - xiaohe"
       ]
     },
     {
@@ -102,7 +139,9 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
