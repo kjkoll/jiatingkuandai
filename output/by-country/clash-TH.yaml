@@ -5,50 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: help1.digikala-aparat-zula.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  tls: true
-  servername: wallweb8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
-- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: 158.173.247.130
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 158.173.247.130
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 8.213.215.69
-  port: 53612
-  udp: true
-  type: vmess
-  uuid: 7128f6c8-785b-4b6e-ea19-c54334e36341
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
-- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -59,7 +22,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
   server: 13.249.74.88
   port: 80
   udp: true
@@ -70,7 +33,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -81,7 +44,7 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -102,9 +65,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 06 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -115,8 +75,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 06 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 07 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
 rules:
 - MATCH,PROXIES
