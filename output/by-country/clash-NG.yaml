@@ -30,13 +30,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇬 尼日利亚 (Nigeria) 04 - xiaohe
-  server: sclass-01.catcat321.com
-  port: 20103
+  server: 31.57.98.7
+  port: 52014
   udp: true
-  type: trojan
-  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
