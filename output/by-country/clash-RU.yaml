@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 84.75.64.108
   port: 443
@@ -25,16 +25,16 @@ proxies:
   servername: bcd707t.es21.hopnode.icu
   client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 194.26.229.207
-  port: 2200
+  server: 168.113.187.116
+  port: 443
   udp: true
   type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: rzd.ru
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: files.vpvi.store
+  skip-cert-verify: false
+  client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -44,13 +44,28 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 3ac64dg.msk5.hopnode.icu
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  reality-opts:
+    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
+    short-id: 36042356472229fd
+  servername: 3ac64dg.msk5.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df15f9ab7ee1
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: cdn.dobrotogether.fun
   port: 443
   udp: true
@@ -59,7 +74,7 @@ proxies:
   tls: true
   servername: cdn.dobrotogether.fun
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /session-ws
@@ -75,6 +90,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,5 +101,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 rules:
 - MATCH,PROXIES

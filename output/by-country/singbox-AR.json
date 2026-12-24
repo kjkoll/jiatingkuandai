@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇷 阿根廷 (Argentina) 01 - xiaohe",
-      "server": "89.40.166.18",
+      "server": "149.22.83.129",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇷 阿根廷 (Argentina) 03 - xiaohe",
-      "server": "149.22.83.129",
+      "server": "89.40.166.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,8 +62,20 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇦🇷 阿根廷 (Argentina) 06 - xiaohe",
+      "server": "sclass-a1.catcat321.com",
+      "server_port": 20119,
+      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇷 阿根廷 (Argentina) 07 - xiaohe",
       "server": "89.40.166.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -92,7 +104,8 @@
         "🇦🇷 阿根廷 (Argentina) 03 - xiaohe",
         "🇦🇷 阿根廷 (Argentina) 04 - xiaohe",
         "🇦🇷 阿根廷 (Argentina) 05 - xiaohe",
-        "🇦🇷 阿根廷 (Argentina) 06 - xiaohe"
+        "🇦🇷 阿根廷 (Argentina) 06 - xiaohe",
+        "🇦🇷 阿根廷 (Argentina) 07 - xiaohe"
       ]
     },
     {
@@ -104,7 +117,8 @@
         "🇦🇷 阿根廷 (Argentina) 03 - xiaohe",
         "🇦🇷 阿根廷 (Argentina) 04 - xiaohe",
         "🇦🇷 阿根廷 (Argentina) 05 - xiaohe",
-        "🇦🇷 阿根廷 (Argentina) 06 - xiaohe"
+        "🇦🇷 阿根廷 (Argentina) 06 - xiaohe",
+        "🇦🇷 阿根廷 (Argentina) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
