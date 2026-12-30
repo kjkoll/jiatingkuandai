@@ -18,7 +18,7 @@ proxies:
   servername: de1.seliora.ru
   client-fingerprint: ''
 - name: 🇦🇪 阿联酋 (UAE) 02 - xiaohe
-  server: uae.unixzone.us
+  server: 84.235.244.108
   port: 22573
   udp: true
   type: vless
